@@ -12,6 +12,7 @@ try:
         print (f"{egp_amount:.2f} egp entsprechen {use_amount:.2f} usd")
 except ValueError:
     print ("es tut mir leid aber es gib einen Fehler und ich weis es nicht was ist den Fehler")
+     print ("es tut mir leid aber es gib einen Fehler und ich weis es nicht was ist den Fehler")
 
     
 
